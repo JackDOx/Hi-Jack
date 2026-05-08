@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jack Do — Professional Pho Enjoyer 🍜</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="/client/quick.js"></script>
+</head>
+<body>
+
+  <!-- Floating emojis in the background -->
+  <div class="floaties" aria-hidden="true">
+    <span>🏸</span><span>🥢</span><span>🍜</span><span>🎮</span>
+    <span>🥒</span><span>🏔️</span><span>🎱</span><span>🍗</span>
+    <span>🍟</span><span>🐉</span><span>🌶️</span><span>🦝</span>
+  </div>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-photo">
+        <!-- Drop your hero photo into images/hero.jpg -->
+        <img src="images/hero.jpg" alt="Jack Do, looking suspiciously cool"
+             onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'placeholder',innerHTML:'📸<br><small>drop a photo at<br>images/hero.jpg</small>'}))">
+      </div>
+      <h1>
+        Hi, I'm <span class="name-pop">Jack Do</span> 👋
+      </h1>
+      <p class="tagline">
+        4th-year CS student at <span class="ubc">UBC Vancouver</span> 🐻 ·
+        Vietnamese 🇻🇳 ·
+        Freshly Toronto-pilled 🇨🇦
+      </p>
+      <p class="subtagline">
+        currently <span class="blink">debugging</span> my new life in the 6ix
+      </p>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="card about">
+      <h2>📜 The Lore</h2>
+      <p>
+        Born in <strong>Vietnam 🇻🇳</strong>, raised on rice and parental expectations, escaped to
+        <strong>Vancouver</strong> for a CS degree at <strong>UBC</strong>, and just <em>yeeted</em>
+        myself across the country to <strong>Toronto</strong>.
+      </p>
+      <p>
+        I came for the opportunities. I stayed because the poutine slaps.
+      </p>
+      <ul class="stats">
+        <li>📍 <strong>Now:</strong> Toronto, ON</li>
+        <li>🎓 <strong>School:</strong> UBC — Year 4 of "almost done, I promise"</li>
+        <li>💻 <strong>Major:</strong> Computer Science (the one with too many semicolons)</li>
+        <li>🌏 <strong>From:</strong> Vietnam, originally</li>
+        <li>👥 <strong>Team:</strong> Markets, Catalog</li>
+        <li>💻 <strong>Team:</strong> Markets, Catalog</li>
+      </ul>
+
+      <div class="tech-stack">
+        <h3>🛠️ Weapons of Choice</h3>
+        <p class="tech-sub">where I've spent the most semicolons:</p>
+        <div class="tech-grid">
+          <div class="tech tech-java">
+            <div class="tech-logo">☕</div>
+            <div class="tech-info">
+              <span class="tech-name">Java + Spring Boot</span>
+              <span class="tech-years">4 years</span>
+            </div>
+            <span class="tech-badge">main</span>
+          </div>
+          <div class="tech tech-csharp">
+            <div class="tech-logo">🟪</div>
+            <div class="tech-info">
+              <span class="tech-name">C# + .NET Core</span>
+              <span class="tech-years">3 years</span>
+            </div>
+            <span class="tech-badge">strong</span>
+          </div>
+        </div>
+        <p class="tech-note">
+          So if you see me write <code>def</code> and immediately follow it with curly braces — I am, technically, healing. 🩹
+        </p>
+      </div>
+    </section>
+
+    <!-- WORKING WITH ME -->
+    <section class="card workstyle">
+      <h2>🤝 Working With Me</h2>
+      <p class="workstyle-sub">a tiny manual for the human you just got paired with:</p>
+      <div class="ws-grid">
+        <div class="ws-item ws-comm">
+          <div class="ws-icon">💬</div>
+          <h3>Communication</h3>
+          <p>
+            <strong>DMs &gt; everything.</strong> If you need me, just slide into Slack — no need to schedule a 30-min meeting to ask a 30-second question.
+            I'm <strong>down to pair</strong> on any problem. Especially right now: I'm new to the team and there's a <em>lot</em> to explore.
+          </p>
+        </div>
+        <div class="ws-item ws-feedback">
+          <div class="ws-icon">📣</div>
+          <h3>Feedback</h3>
+          <p>
+            I <strong>love</strong> feedback. Even — <em>especially</em> — the spicy kind. Say more about it. 🌶️<br>
+            If you spot something I should improve, learn, or change: <strong>tell me</strong>. Don't keep it a secret. I want to know. I won't take it personally — I'll take notes.
+          </p>
+        </div>
+        <div class="ws-item ws-process">
+          <div class="ws-icon">🔍</div>
+          <h3>Work Style</h3>
+          <p>
+            New PR or bug lands on my desk? My ritual:
+          </p>
+          <ol class="ws-steps">
+            <li>Read the problem until I actually <em>get</em> it.</li>
+            <li>If it's a bug, <strong>reproduce it locally first</strong>. No repro, no fix.</li>
+            <li><em>Then</em> start coding — or pull someone in to pair.</li>
+          </ol>
+          <p class="ws-tldr">
+            tldr: understand → reproduce → solve. Skipping step 2 is how bugs get "fixed" three times. 🙃
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- NOW / CURRENTLY -->
+    <section class="card now">
+      <h2>⚡ Currently</h2>
+      <p class="now-sub">a snapshot of what's eating my brain this week:</p>
+      <div class="now-grid">
+        <div class="now-item">
+          <span class="now-label">📚 Learning</span>
+          <p>Ruby on Rails, AWS, GCP, Kubernetes, Terraform, and "infrastructure" — a word that, I've learned, just means <em>more YAML</em>.</p>
+        </div>
+        <div class="now-item">
+          <span class="now-label">🍳 Cooking</span>
+          <p>Toronto UberEats is <strong>1.3×</strong> Vancouver prices. The math is mathing. The wallet is crying. So I'm learning to feed myself like an adult.</p>
+        </div>
+        <div class="now-item">
+          <span class="now-label">📱 Doomscrolling</span>
+          <p>Professional bedtime athlete. Sleep is for people who haven't seen the next reel. 8 more minutes. <em>Just 8 more.</em></p>
+        </div>
+        <div class="now-item lol">
+          <span class="now-label">🎮 League of Legends</span>
+          <p>
+            <strong>Jack Does #NA1</strong> · <span class="lol-rank">💎 Diamond III</span> · Top lane main 🛡️<br>
+            Looking for a duo? Hook me up. I bring the split-push, you bring the bot lane that doesn't int.
+            <em>FF15 enthusiasts need not apply.</em>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOBBIES -->
+    <section class="card hobbies">
+      <h2>🎯 Hobbies (a.k.a. excuses to avoid LeetCode)</h2>
+      <div class="hobby-grid">
+        <div class="hobby">
+          <div class="hobby-icon">🏸</div>
+          <h3>Badminton</h3>
+          <p>I will smash the shuttlecock <em>and</em> your dreams.</p>
+        </div>
+        <div class="hobby">
+          <div class="hobby-icon">🥾</div>
+          <h3>Hiking</h3>
+          <p>Walking up a hill, then complaining about it. The full BC experience.</p>
+        </div>
+        <div class="hobby">
+          <div class="hobby-icon">🎱</div>
+          <h3>Billiards / Pool</h3>
+          <p>I called that pocket. Spiritually. In another timeline.</p>
+        </div>
+        <div class="hobby">
+          <div class="hobby-icon">🎮</div>
+          <h3>League of Legends</h3>
+          <p>
+            Hardstuck believer. I don't have a tilt problem,
+            <s>my team does</s>. <span class="rank">GG WP 🐐</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOD -->
+    <section class="card food">
+      <h2>🍴 Sacred Foods</h2>
+      <p class="food-intro">If we eat together, here's what I'm ordering:</p>
+      <div class="food-grid">
+        <div class="dish">
+          <div class="dish-emoji">🍜</div>
+          <h3>Phở</h3>
+          <p>The OG. Beef broth so good it qualifies as a personality trait.</p>
+          <div class="meter"><span style="width:100%">10/10</span></div>
+        </div>
+        <div class="dish">
+          <div class="dish-emoji">🍟</div>
+          <h3>Poutine</h3>
+          <p>Toronto initiation ritual. Cheese curds = small victories.</p>
+          <div class="meter"><span style="width:95%">9.5/10</span></div>
+        </div>
+        <div class="dish">
+          <div class="dish-emoji">🍗</div>
+          <h3>Korean Boneless Chicken</h3>
+          <p>Crispy, saucy, possibly unstoppable. No bones, no problems.</p>
+          <div class="meter"><span style="width:97%">9.7/10</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TORONTO vs VANCOUVER SCOREBOARD -->
+    <section class="card scoreboard">
+      <h2>🥊 Toronto vs Vancouver: The Scoreboard</h2>
+      <p class="score-sub">An entirely unbiased breakdown by someone who has lived in both. (Biased.)</p>
+      <div class="versus-header">
+        <div class="vs-team to">🇨🇦 Toronto</div>
+        <div class="vs-team van">🏔️ Vancouver</div>
+      </div>
+      <ul class="rounds">
+        <li class="round to-wins">
+          <span class="round-name">🍟 Poutine</span>
+          <span class="round-score"><b>1</b> – 0</span>
+          <span class="round-note">Closer to Quebec. Curds win.</span>
+        </li>
+        <li class="round van-wins">
+          <span class="round-name">🍜 Phở</span>
+          <span class="round-score">0 – <b>1</b></span>
+          <span class="round-note">Vancouver's Vietnamese scene is undefeated.</span>
+        </li>
+        <li class="round van-wins">
+          <span class="round-name">🏔️ Mountains</span>
+          <span class="round-score">0 – <b>1</b></span>
+          <span class="round-note">Toronto's "mountain" is the CN Tower lying down.</span>
+        </li>
+        <li class="round van-wins">
+          <span class="round-name">🥾 Hiking</span>
+          <span class="round-score">0 – <b>1</b></span>
+          <span class="round-note">The Chief vs… a ravine? Be serious.</span>
+        </li>
+        <li class="round van-wins">
+          <span class="round-name">🏖️ Beaches</span>
+          <span class="round-score">0 – <b>1</b></span>
+          <span class="round-note">Lake Ontario is brave but unconvincing.</span>
+        </li>
+        <li class="round van-wins">
+          <span class="round-name">🍣 Sushi</span>
+          <span class="round-score">0 – <b>1</b></span>
+          <span class="round-note">Vancouver sushi = unfair advantage.</span>
+        </li>
+        <li class="round van-wins">
+          <span class="round-name">🥟 Dim Sum</span>
+          <span class="round-score">0 – <b>1</b></span>
+          <span class="round-note">Richmond. That's the whole argument.</span>
+        </li>
+        <li class="round van-wins">
+          <span class="round-name">🌸 Cherry Blossoms</span>
+          <span class="round-score">0 – <b>1</b></span>
+          <span class="round-note">Two weeks of pink propaganda.</span>
+        </li>
+        <li class="round to-wins">
+          <span class="round-name">🍗 Korean Food</span>
+          <span class="round-score"><b>1</b> – 0</span>
+          <span class="round-note">Bloor Street K-Town doesn't miss.</span>
+        </li>
+        <li class="round to-wins">
+          <span class="round-name">🥯 Bagels</span>
+          <span class="round-score"><b>1</b> – 0</span>
+          <span class="round-note">Vancouver thinks bagels are decorative.</span>
+        </li>
+        <li class="round to-wins">
+          <span class="round-name">🌍 Diversity</span>
+          <span class="round-score"><b>1</b> – 0</span>
+          <span class="round-note">~half the city was born somewhere else. iconic.</span>
+        </li>
+        <li class="round to-wins">
+          <span class="round-name">🏀 NBA</span>
+          <span class="round-score"><b>1</b> – 0</span>
+          <span class="round-note">We the North. Vancouver had the Grizzlies for 20 minutes.</span>
+        </li>
+        <li class="round to-wins">
+          <span class="round-name">☀️ Actual Summer</span>
+          <span class="round-score"><b>1</b> – 0</span>
+          <span class="round-note">Toronto: real summer. Vancouver: "summer" with sweater.</span>
+        </li>
+        <li class="round van-wins">
+          <span class="round-name">🌧️ Winters (mild)</span>
+          <span class="round-score">0 – <b>1</b></span>
+          <span class="round-note">Toronto winter is a personality test you fail.</span>
+        </li>
+        <li class="round to-wins">
+          <span class="round-name">💼 Tech Scene</span>
+          <span class="round-score"><b>1</b> – 0</span>
+          <span class="round-note">More offices, more coffee, more "we're hiring".</span>
+        </li>
+        <li class="round van-wins">
+          <span class="round-name">🚇 Public Transit</span>
+          <span class="round-score"><b>0</b> – 1</span>
+          <span class="round-note">TTC is delayed. SkyTrain doesn't go anywhere new since 2009.</span>
+        </li>
+        <li class="round tie">
+          <span class="round-name">🏠 Rent Pain</span>
+          <span class="round-score"><b>0</b> – <b>1</b></span>
+          <span class="round-note">Both will eat your paycheck. Different cuisines.</span>
+        </li>
+        <li class="round tie">
+          <span class="round-name">🚗 Bad Drivers</span>
+          <span class="round-score"><b>1</b> – <b>1</b></span>
+          <span class="round-note">Tied. Different flavors of chaos.</span>
+        </li>
+      </ul>
+      <div class="final-score">
+        <strong>Final:</strong> Toronto 🟰 Vancouver — and Jack wins because he gets to eat both 🏆🍜🍟
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="card gallery">
+      <h2>📸 Photo Wall</h2>
+      <p class="gallery-hint">
+        Drop photos into the <code>images/</code> folder as
+        <code>1.jpg</code>, <code>2.jpg</code>, <code>3.jpg</code>, <code>4.jpg</code> —
+        they'll auto-appear here. ✨
+      </p>
+      <div class="photo-grid">
+        <div class="photo-slot">
+          <img src="images/1.jpg" alt="Jack doing something cool"
+               onerror="this.parentElement.classList.add('empty');this.remove();">
+          <span class="slot-label">images/1.jpg</span>
+        </div>
+        <div class="photo-slot">
+          <img src="images/2.jpg" alt="Jack doing something cooler"
+               onerror="this.parentElement.classList.add('empty');this.remove();">
+          <span class="slot-label">images/2.jpg</span>
+        </div>
+        <div class="photo-slot">
+          <img src="images/3.jpg" alt="Jack and friends"
+               onerror="this.parentElement.classList.add('empty');this.remove();">
+          <span class="slot-label">images/3.jpg</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="card contact">
+      <h2>📬 Slide Into My Inbox</h2>
+      <p class="contact-sub">DMs open. Bug reports, lunch invites, LoL duo requests — all welcome.</p>
+      <ul class="contact-list">
+        <li>
+          <span class="contact-icon">📧</span>
+          <div>
+            <span class="contact-label">Email</span>
+            <a href="mailto:jack.do@shopify.com">jack.do@shopify.com</a>
+          </div>
+        </li>
+        <li>
+          <span class="contact-icon">💬</span>
+          <div>
+            <span class="contact-label">Slack</span>
+            <a href="https://shopify.enterprise.slack.com/team/jack.do" target="_blank" rel="noopener">@jack.do</a>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>Built with ❤️, ☕, and questionable life choices · Hosted on Quick</p>
+      <button id="vibe-check" type="button">🎲 vibe check</button>
+      <p id="vibe-output" class="vibe-output"></p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
