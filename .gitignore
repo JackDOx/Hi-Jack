@@ -16,3 +16,6 @@ npm-debug.log*
 
 # Quick local cache
 .quick/
+
+# Claude Code local settings
+.claude/
